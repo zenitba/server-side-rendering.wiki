@@ -20,6 +20,8 @@ Maandag 6 maart begin van de sprint hebben we samen met Koop de opdracht doorgen
 
 Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven voor de opdrachtgevers. Deze debriefing heb ik samen met Roelie, Daan en Rick geschreven dus die hoefde ik niet opnieuw te schrijven.
 
+>https://icthva-my.sharepoint.com/:b:/r/personal/zenit_araya_hva_nl/Documents/Chatbestanden%20van%20Microsoft%20Teams/debriefing%20squad%20c%20rick%20daan%20roellie%20zenit.pdf?csf=1&web=1&e=TcGKlR
+
 <img width="429" alt="Schermafbeelding 2023-03-15 om 20 39 18" src="https://user-images.githubusercontent.com/112856019/225424840-2fbdc792-bf78-457a-8346-f7908a72a4e0.png">
 
 
