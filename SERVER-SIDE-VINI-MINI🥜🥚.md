@@ -30,6 +30,9 @@ Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven vo
 # Ontwerpen 🎨
 Ik ben begonnen met een basis schets en daarna heb ik de elementen erbij toegevoegd zodat het ook mijn kan helpen met coderen.
 Mijn idee dat ik wil maken is een homepage met allergenen.
+
+<img width="558" alt="Schermafbeelding 2023-03-17 om 10 02 17" src="https://user-images.githubusercontent.com/112856019/225859780-3cfc6a43-b853-4bfe-bb37-fa079a65a25a.png">
+
 # Bouwen 👩🏾‍💻
 ### Node, Express en Ejs 
 
